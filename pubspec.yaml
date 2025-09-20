@@ -1,0 +1,29 @@
+name: tcnserial
+description: A TCN Vending Machine Communication Flutter plugin.
+version: 0.0.1
+author: Carlos Alito
+homepage: https://github.com/carlosalito/tcn_serial
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter  
+  rxdart: ^0.28.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.idhea.tcnserial
+        pluginClass: TcnserialPlugin
+      ios:
+        pluginClass: TcnserialPlugin
+
+
